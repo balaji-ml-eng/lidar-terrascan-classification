@@ -122,6 +122,8 @@ This project builds on [Myria3D](https://github.com/IGNF/myria3d) by IGN (Instit
 
 BSD 3-Clause License. See [LICENSE](LICENSE).
 
-## Author
+## Authors
 
 **Likhith R** — GitHub: [mr-liki](https://github.com/mr-liki)
+
+**Balaji K** — GitHub: [balaji-ml-eng](https://github.com/balaji-ml-eng)
